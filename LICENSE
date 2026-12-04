@@ -36,3 +36,7 @@ Science Communication Design Laboratory, Kagawa University
 
 Third-party software, libraries, data, fonts, images, maps, and other external
 materials remain subject to their respective licenses and terms.
+
+## Scope and third-party rights (2026-12-04)
+
+Reuse review pending: the MIT grant covers only original code for which the Laboratory holds the necessary rights. It does not license the bundled yolo11n.onnx, yolo26n.onnx, yolov8n-face.onnx, emotiefflib.onnx, poster_v2_affectnet8_int8.onnx or poster_v2_rafdb_int8.onnx weights, training data, or external dependencies. Their exact upstream origins, versions, redistribution and commercial-use conditions must be verified before representing this complete application as freely reusable. This notice does not withdraw previously valid grants.
